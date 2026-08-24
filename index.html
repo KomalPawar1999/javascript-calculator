@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="themeToggle">🌙 Dark Mode</button>
+    <div class="calculator">
+        <input type="text" id="display" readonly>
+        <div class="buttons">
+            <button id="clear">C</button>
+            <button class="operator">&#247;</button>
+            <button class="operator">&#215;</button>
+            <button id="backspace">&#9003;</button>
+
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class="operator">-</button>
+
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class="operator">+</button>
+
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button id="equals">=</button>
+            
+            <button>0</button>
+            <button>.</button>
+            <button class="operator"> %</button>
+
+        </div>
+    </div>
+
+    <div class="history">
+
+        <h2>Calculation History</h2>
+        <ul id="historyList"></ul>
+        <button id="clearHistory">Clear History</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
